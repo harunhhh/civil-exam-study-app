@@ -1,0 +1,185 @@
+.classification-page .classification-content {
+  max-width: 1500px;
+}
+.classification-page .admin-title-row {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.classification-columns {
+  display: grid;
+  grid-template-columns: minmax(320px, 1fr) minmax(0, 1.3fr);
+  gap: 24px;
+  align-items: start;
+}
+.classification-columns .quiz-card {
+  min-width: 0;
+  margin: 0;
+}
+.classification-section-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 2;
+}
+.classification-section-heading h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0;
+}
+.classification-section-heading h2 small {
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+.classification-section-heading .dialog-primary {
+  padding: 8px 12px;
+  font-size: 0.9rem;
+}
+.classification-field-list {
+  display: grid;
+  gap: 8px;
+}
+.classification-list-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #cedcc1;
+  border-radius: 8px;
+  padding: 8px;
+  background: white;
+  min-width: 0;
+}
+.classification-list-row.is-selected {
+  border-color: #426e31;
+  background: #edf3e5;
+  box-shadow: inset 4px 0 #426e31;
+}
+.classification-list-row.is-dragging {
+  opacity: 0.5;
+}
+.classification-list-row.is-drop-target {
+  outline: 3px solid #376fba;
+  outline-offset: 1px;
+  background: #eaf2ff;
+}
+.classification-drag-handle {
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  background: transparent;
+  border: 0;
+  border-radius: 4px;
+  color: #55624c;
+  font-size: 1.5rem;
+  padding: 6px;
+  min-width: 36px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+.classification-drag-handle:active {
+  cursor: grabbing;
+}
+.classification-field-select {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 8px;
+  min-width: 0;
+  border: 0;
+  padding: 8px 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.classification-field-select small {
+  grid-column: 1;
+}
+.classification-field-select > span {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+}
+.classification-child-name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 8px 4px;
+}
+.classification-row-actions {
+  display: grid;
+  grid-template-columns: repeat(2, auto);
+  gap: 4px;
+  flex-shrink: 0;
+}
+.classification-row-actions .mypage-back,
+.classification-row-actions .classification-row-delete {
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  min-height: 32px;
+}
+/* 削除は赤（danger）。.mypage-back は色を白・緑に決めるので付けない */
+.classification-row-delete {
+  white-space: nowrap;
+}
+.classification-order {
+  display: flex;
+  justify-content: end;
+  gap: 4px;
+  grid-column: 1 / -1;
+}
+.classification-order button {
+  min-width: 36px;
+  min-height: 30px;
+  border: 1px solid #becdb4;
+  border-radius: 6px;
+  background: white;
+  color: var(--color-primary);
+  font: inherit;
+  cursor: pointer;
+}
+.classification-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.classification-page button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.classification-name-dialog {
+  box-sizing: border-box;
+  width: min(460px, calc(100vw - 32px));
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  border: 1px solid #cedcc1;
+  border-radius: 16px; /* ほかのダイアログ（共通の Dialog）と同じ角の丸み */
+  padding: 24px;
+  color: #25334a;
+}
+.classification-name-dialog::backdrop {
+  background: rgb(20 30 20 / 55%);
+}
+.classification-name-dialog h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+.classification-name-dialog input {
+  width: 100%;
+  box-sizing: border-box;
+}
+@media (max-width: 850px) {
+  .classification-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

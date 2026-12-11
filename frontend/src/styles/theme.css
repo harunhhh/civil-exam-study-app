@@ -1,0 +1,16 @@
+/* パンフレットの淡い緑、キャラクターの紺色を参考にしたブランド値。 */
+:root {
+  --color-primary: #325a33;
+  --color-primary-hover: #254627;
+  --color-accent: #83b841;
+  --color-soft: #e5eed7;
+  --color-navy: #25334a;
+  --color-background: #fafbf7;
+  --color-surface: #fff;
+  --color-text: #29342b;
+  --color-muted: #606b61;
+  --color-border: #dce4d4;
+  --color-disabled: #eceee9;
+  --font-family: 'Yu Gothic', Meiryo, sans-serif;
+  --radius-card: 1rem;
+}

@@ -1,0 +1,57 @@
+.published-mock-card {
+  padding: 1rem;
+  margin-top: 1rem;
+  border: 1px solid #d6e1cb;
+  background: #fafbf7;
+  border-radius: 0.8rem;
+  overflow-wrap: anywhere;
+}
+.published-mock-card h3 {
+  margin: 0 0 0.5rem;
+  color: var(--color-primary);
+}
+.published-mock-card p {
+  margin: 0.5rem 0 1rem;
+}
+.published-mock-card .published-mock-created {
+  font-size: 0.85rem;
+  color: #596952;
+}
+.published-mock-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+.published-mock-part-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  flex: 1 1 15rem;
+}
+.published-mock-parts .dialog-primary {
+  display: block;
+  flex: 1 1 10rem;
+  margin: 0;
+  text-align: center;
+  text-decoration: none;
+}
+.published-mock-parts .published-mock-retake {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.5rem;
+  font-size: 0.9rem;
+  border: 1px solid var(--color-primary);
+  color: var(--color-primary);
+  background: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.published-mock-parts .published-mock-retake:hover {
+  background: #f0f7ea;
+}
+.published-mock-picker button {
+  margin-left: 0.5rem;
+}

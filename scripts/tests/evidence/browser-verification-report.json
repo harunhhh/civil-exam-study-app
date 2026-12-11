@@ -1,0 +1,375 @@
+{
+  "timestamp": "2026-11-05T05:59:07.868Z",
+  "browserVersion": "HeadlessChrome/156.0.8078.47",
+  "appHealth": {
+    "url": "http://localhost:5173/",
+    "hasErrorNotice": false,
+    "errorNoticeText": null
+  },
+  "viewportTests": [
+    {
+      "screen": "menu",
+      "screenName": "A01 管理メニュー",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "menu",
+      "screenName": "A01 管理メニュー",
+      "viewport": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "menu",
+      "screenName": "A01 管理メニュー",
+      "viewport": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "menu",
+      "screenName": "A01 管理メニュー",
+      "viewport": "small-320",
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "users",
+      "screenName": "A02 ユーザー管理",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "users",
+      "screenName": "A02 ユーザー管理",
+      "viewport": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "users",
+      "screenName": "A02 ユーザー管理",
+      "viewport": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "users",
+      "screenName": "A02 ユーザー管理",
+      "viewport": "small-320",
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "examDates",
+      "screenName": "A06 試験日設定",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "examDates",
+      "screenName": "A06 試験日設定",
+      "viewport": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "examDates",
+      "screenName": "A06 試験日設定",
+      "viewport": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "examDates",
+      "screenName": "A06 試験日設定",
+      "viewport": "small-320",
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "grades",
+      "screenName": "A08 成績確認",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "grades",
+      "screenName": "A08 成績確認",
+      "viewport": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "grades",
+      "screenName": "A08 成績確認",
+      "viewport": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "grades",
+      "screenName": "A08 成績確認",
+      "viewport": "small-320",
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "classification",
+      "screenName": "分類編集",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "classification",
+      "screenName": "分類編集",
+      "viewport": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "classification",
+      "screenName": "分類編集",
+      "viewport": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "classification",
+      "screenName": "分類編集",
+      "viewport": "small-320",
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "reports",
+      "screenName": "A12 修正報告一覧",
+      "viewport": "desktop-1440",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "reports",
+      "screenName": "A12 修正報告一覧",
+      "viewport": "tablet-768",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "reports",
+      "screenName": "A12 修正報告一覧",
+      "viewport": "mobile-390",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "hasOverflow": false,
+      "overflowPx": 0
+    },
+    {
+      "screen": "reports",
+      "screenName": "A12 修正報告一覧",
+      "viewport": "small-320",
+      "width": 320,
+      "height": 568,
+      "scrollWidth": 320,
+      "hasOverflow": false,
+      "overflowPx": 0
+    }
+  ],
+  "keyboardAndFocusTests": [
+    {
+      "target": "Select (FilterPopover)",
+      "screen": "global",
+      "opened": true,
+      "closedOnEscape": true,
+      "activeElementBefore": "修正報告一覧 (A12)▾",
+      "activeElementAfter": "修正報告一覧 (A12)▾",
+      "focusRestored": true
+    },
+    {
+      "target": "UserPicker Dialog (A02)",
+      "screen": "users",
+      "opened": true,
+      "closedOnEscape": true,
+      "activeElementBefore": "ユーザー一覧を開く",
+      "activeElementAfter": "ユーザー一覧を開く",
+      "focusRestored": true
+    },
+    {
+      "target": "EditDialog (Classification)",
+      "screen": "classification",
+      "opened": true,
+      "closedOnEscape": true,
+      "activeElementBefore": "＋ 大分類を追加",
+      "activeElementAfter": "＋ 大分類を追加",
+      "focusRestored": true
+    },
+    {
+      "target": "GradeUserPicker Details Dropdown (A08)",
+      "screen": "grades",
+      "opened": true,
+      "toggledCloseAndReopen": true,
+      "userCountInPicker": 4,
+      "summaryText": "ユーザーを選ぶ（0人選択中／全4人）"
+    }
+  ],
+  "networkApiTests": [
+    {
+      "endpoint": "/api/auth/login",
+      "method": "POST",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "Real Login OK: id=1, email=admin@example.com, role=admin, name=管理者"
+    },
+    {
+      "endpoint": "/api/auth/me",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "Session Verified: admin@example.com (role: admin)"
+    },
+    {
+      "endpoint": "/api/ready",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "status: ready",
+      "sampleData": "{\"status\":\"ready\"}"
+    },
+    {
+      "endpoint": "/api/admin/users",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "total: 5, items: 5",
+      "sampleData": "{\"items\":[{\"user_id\":1,\"email\":\"admin@example.com\",\"name\":\"管理者\",\"role\":\"admin\",\"target_grade\":\"both\",\"is_studying\":true,\"deleted_at\":null,\"locked_at\":"
+    },
+    {
+      "endpoint": "/api/admin/exam-dates",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "total: 2, items: 2",
+      "sampleData": "{\"items\":[{\"exam_date_id\":1,\"name\":\"2級 第二次検定\",\"exam_date\":\"2026-11-25\",\"grade\":null,\"version\":1},{\"exam_date_id\":2,\"name\":\"1級 第二次検定\",\"exam_date\":\"2026"
+    },
+    {
+      "endpoint": "/api/admin/grades/exam-dates",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "exam_dates: 2",
+      "sampleData": "{\"exam_dates\":[{\"exam_date_id\":1,\"name\":\"2級 第二次検定\",\"exam_date\":\"2026-11-25\",\"grade\":null,\"period_start\":null,\"period_end\":\"2026-11-24\"},{\"exam_date_id"
+    },
+    {
+      "endpoint": "/api/admin/grades/records",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "today: 2026-11-05, users: 5",
+      "sampleData": "{\"today\":\"2026-11-05\",\"users\":[{\"user_id\":1,\"name\":\"管理者\",\"email\":\"admin@example.com\",\"role\":\"admin\",\"target_grade\":\"both\",\"is_studying\":true},{\"user_i"
+    },
+    {
+      "endpoint": "/api/admin/reports",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "total: 3, items: 3",
+      "sampleData": "{\"items\":[{\"report_id\":3,\"user_id\":1,\"reporter_name\":\"管理者\",\"question_id\":741,\"first_exam_question_id\":741,\"exam_type\":\"first\",\"question_deleted\":false"
+    },
+    {
+      "endpoint": "/api/admin/fields",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "total: 8, items: 8",
+      "sampleData": "{\"items\":[{\"field_id\":1,\"name\":\"施工計画\",\"display_order\":1},{\"field_id\":2,\"name\":\"土工\",\"display_order\":2},{\"field_id\":3,\"name\":\"コンクリート工\",\"display_order\":3"
+    },
+    {
+      "endpoint": "/api/admin/subfields",
+      "method": "GET",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "total: 97, items: 97",
+      "sampleData": "{\"items\":[{\"subfield_id\":1,\"field_id\":1,\"field\":\"施工計画\",\"theme\":\"施工計画\",\"name\":\"施工計画の立案\",\"display_order\":1},{\"subfield_id\":2,\"field_id\":1,\"field\":\"施工計画\""
+    },
+    {
+      "endpoint": "/api/admin/users/csv-import?preview=true",
+      "method": "POST",
+      "status": 200,
+      "isRealFastAPI": true,
+      "result": "{\"items\":[{\"email\":\"verified_perfect_user@example.com\",\"name\":\"完全検証花子\",\"role\":\"learner\"}]}"
+    }
+  ]
+}

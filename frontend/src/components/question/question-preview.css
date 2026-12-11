@@ -1,0 +1,117 @@
+@import '../../styles/quiz.css';
+/* Shared preview CSS; no question-workspace page stylesheet is required. */
+.import-question-dialog {
+  box-sizing: border-box;
+  width: min(1000px, calc(100vw - 2rem));
+  max-height: 92dvh;
+  overflow: auto;
+  padding: 1.25rem;
+  border: 1px solid #cedcc1;
+  border-radius: 16px;
+  background: #fafbf7;
+  color: #25334a;
+}
+.import-question-dialog::backdrop {
+  background: rgb(20 30 20 / 65%);
+}
+.import-question-dialog h2 {
+  margin: 0;
+  font-size: 1.4rem;
+  overflow-wrap: anywhere;
+}
+
+.import-question-dialog .quiz-question-text,
+.workspace-inline-preview .quiz-question-text,
+.import-question-dialog .quiz-choices span,
+.workspace-inline-preview .quiz-choices span,
+.import-question-dialog li,
+.workspace-inline-preview li {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.import-question-dialog figure {
+  margin: 1rem 0;
+}
+
+.import-question-dialog figcaption {
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+
+.import-question-dialog textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.75rem;
+  border: 1px solid #becdb4;
+  border-radius: 8px;
+}
+
+.workspace-inline-preview figure {
+  margin: 12px 0;
+}
+
+.workspace-inline-preview textarea {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Display-only preview owns its scroll lock and preserves multiline answers. */
+html:has(.import-question-dialog[open]) {
+  overflow-y: hidden;
+  scrollbar-gutter: stable;
+}
+:is(.import-question-dialog, .workspace-inline-preview) .import-preserve-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+}
+.ui-question-preview .chart-footnote {
+  color: #606b61;
+  font-size: 0.9rem;
+}
+/* 小問・解答の切り替え。スクロールしても上に残し、選択中は編集画面の小問ボタンと同じ緑にする */
+.question-preview-parts {
+  position: sticky;
+  top: -1.25rem;
+  z-index: 2;
+  display: flex;
+  gap: 0.4rem;
+  overflow-x: auto;
+  margin: 0.75rem -1.25rem;
+  padding: 0.6rem 1.25rem;
+  border-bottom: 1px solid #dce3d6;
+  background: #fafbf7;
+  scrollbar-width: thin;
+}
+.workspace-inline-preview .question-preview-parts {
+  top: 0;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+.question-preview-parts button {
+  flex: none;
+  min-height: 2.25rem;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #becdb4;
+  border-radius: 999px;
+  background: #fff;
+  color: #25334a;
+  font: inherit;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.question-preview-parts button:hover {
+  border-color: var(--color-primary);
+}
+.question-preview-parts button:focus-visible {
+  outline: 3px solid #8fb28a;
+  outline-offset: 2px;
+}
+.question-preview-parts button[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+}

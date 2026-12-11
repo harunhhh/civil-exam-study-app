@@ -1,0 +1,167 @@
+:is(
+    .mascot-notices,
+    .notice-management,
+    .notice-answer-dialog,
+    .notice-practice-state,
+    .home-notice-box,
+    .home-notice-dialog
+  )
+  button:not(.ui-button):not(.classification-trigger):not(
+    .classification-option
+  ):not(.classification-popup-heading > button) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  box-sizing: border-box;
+  max-width: calc(100% - 0.6rem);
+  margin: 0.3rem;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 0.6rem;
+  background: white;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.5;
+  cursor: pointer;
+  transition:
+    background-color 120ms,
+    border-color 120ms;
+}
+:is(
+    .mascot-notices,
+    .notice-management,
+    .notice-answer-dialog,
+    .notice-practice-state,
+    .home-notice-box,
+    .home-notice-dialog
+  )
+  button:not(.ui-button):not(.classification-trigger):not(
+    .classification-option
+  ):not(.classification-popup-heading > button):hover:not(:disabled) {
+  background: var(--color-soft);
+}
+:is(
+    .mascot-notices,
+    .notice-management,
+    .notice-answer-dialog,
+    .notice-practice-state,
+    .home-notice-box,
+    .home-notice-dialog
+  )
+  button.notice-button-primary {
+  background: var(--color-primary);
+  color: white;
+}
+:is(
+    .mascot-notices,
+    .notice-management,
+    .notice-answer-dialog,
+    .notice-practice-state,
+    .home-notice-box,
+    .home-notice-dialog
+  )
+  button.notice-button-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+}
+.notice-management button.notice-button-danger {
+  border-color: #a03524;
+  color: #a03524;
+  background: #fcf2ee;
+}
+.notice-management button.notice-button-danger:hover:not(:disabled) {
+  background: #f8e1da;
+}
+:is(
+    .mascot-notices,
+    .notice-management,
+    .notice-answer-dialog,
+    .notice-practice-state,
+    .home-notice-box,
+    .home-notice-dialog
+  )
+  button:not(.ui-button):not(.classification-popup-heading > button):disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+:is(
+    .mascot-notices,
+    .notice-management,
+    .notice-answer-dialog,
+    .notice-practice-state,
+    .home-notice-box,
+    .home-notice-dialog
+  )
+  button:not(.ui-button):not(
+    .classification-popup-heading > button
+  ):focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.mascot-notices input[type='checkbox'] {
+  accent-color: var(--color-primary);
+}
+.notice-practice-state {
+  padding: 1.5rem;
+}
+.mascot-notices .notice-link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 0.6rem;
+  background: var(--color-primary);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.mascot-notices .notice-link-button:hover {
+  background: var(--color-primary-hover);
+}
+.notice-management input[type='datetime-local'] {
+  min-height: 3rem;
+  padding: 0.65rem;
+  border: 1px solid #aebda3;
+  border-radius: 0.6rem;
+  background: white;
+  font: inherit;
+}
+
+.notice-date-time {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.65rem;
+}
+.notice-date-time > label {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+  font-size: 0.9rem;
+}
+.notice-date-time input,
+.notice-date-time select {
+  box-sizing: border-box;
+  min-height: 2.8rem;
+  max-width: 100%;
+  padding: 0.55rem;
+  border: 1px solid #aebda3;
+  border-radius: 0.6rem;
+  background: white;
+  font: inherit;
+}
+/* お知らせのリンクが解けないときの理由 */
+.notice-practice-unavailable {
+  margin: 0.6rem 0;
+  padding: 0.6rem 0.8rem;
+  border-left: 4px solid #b45309;
+  border-radius: 0.4rem;
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 0.92rem;
+}

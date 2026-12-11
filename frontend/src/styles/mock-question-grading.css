@@ -1,0 +1,202 @@
+.mock-grading-workspace {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+  align-items: start;
+}
+.mock-grading-slots {
+  position: sticky;
+  top: 1rem;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+.mock-grading-slots nav {
+  display: grid;
+  gap: 0.6rem;
+}
+.mock-grading-slots nav button {
+  display: grid;
+  text-align: left;
+  justify-content: start;
+}
+.mock-grading-content {
+  min-width: 0;
+}
+.mock-grading-content .quiz-question-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.mock-grading-content > .mock-heading-row {
+  margin-top: 1rem;
+}
+.mock-home-deadline-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 1rem 0;
+  font-weight: 700;
+}
+.mock-home-deadline-filter select {
+  font: inherit;
+  padding: 0.6rem 1rem;
+  border: 1px solid #aebda3;
+  border-radius: 0.65rem;
+  background: white;
+  color: var(--color-text);
+}
+.mock-expired-disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+@media (max-width: 760px) {
+  .mock-grading-workspace {
+    grid-template-columns: 1fr;
+  }
+  .mock-grading-slots {
+    position: static;
+    max-height: none;
+  }
+  .mock-grading-slots nav {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .mock-grading-slots nav button {
+    flex: 1 1 7rem;
+  }
+}
+
+.mock-question-grading .mock-grading-submit {
+  position: static;
+  padding: 1rem;
+  margin-top: 1rem;
+  box-shadow: none;
+}
+.mock-grading-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0;
+}
+.mock-grading-sources [aria-pressed='true'] {
+  border-color: var(--color-primary);
+  font-weight: 700;
+  box-shadow: inset 0 -3px var(--color-primary);
+}
+
+.mock-question-grading .mock-grading-header {
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+.mock-grading-header h1 {
+  margin: 0;
+}
+.mock-grading-context {
+  margin: 0.5rem 0 0;
+}
+.mock-grading-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.mock-grading-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+.mock-grading-toolbar .mock-grading-sources {
+  margin: 0.5rem 0;
+}
+.mock-grading-sources button {
+  display: grid;
+  gap: 0.2rem;
+  text-align: left;
+}
+.mock-grading-sources button small {
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+.mock-grading-slots h2 {
+  margin-top: 0;
+}
+.mock-grading-slots h2 small {
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+.mock-grading-state.is-pending {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.mock-grading-answer {
+  padding: 1rem 0;
+  border-top: 1px solid #d6e1cb;
+}
+.mock-grading-answer:first-of-type {
+  border-top: 0;
+}
+.mock-grading-answer .mock-feedback-result {
+  margin: 0 0 0.75rem;
+}
+.mock-learner-answer {
+  line-height: 1.9;
+}
+.mock-question-grading .mock-review-judgment {
+  margin: 0.5rem 0;
+  padding: 0.75rem;
+  background: white;
+}
+.mock-grading-feedback {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1rem 0;
+  font-weight: 700;
+}
+.mock-grading-feedback textarea.experience-auto-textarea {
+  overflow: hidden;
+  resize: none;
+}
+.mock-grading-review-dialog,
+.mock-grading-review-dialog.ui-dialog {
+  width: min(56rem, calc(100vw - 2rem));
+  max-height: 85vh;
+  overflow-y: auto;
+}
+.mock-grading-review-dialog .quiz-question-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.mock-grading-review-list {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+.mock-grading-review-list li {
+  padding: 1rem;
+  border: 1px solid #d6e1cb;
+  border-radius: 0.8rem;
+}
+.mock-grading-review-list p {
+  margin: 0.5rem 0;
+}
+@media (max-width: 760px) {
+  .mock-grading-header-actions {
+    width: 100%;
+  }
+  .mock-grading-header-actions button {
+    flex: 1 1 auto;
+  }
+}
+
+.mock-grading-dates p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.8rem;
+  margin: 0.4rem 0;
+}
+.mock-grading-dates span {
+  overflow-wrap: anywhere;
+}

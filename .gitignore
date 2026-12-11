@@ -1,0 +1,50 @@
+# 問題データ・DB・秘密情報（社外持ち出し禁止のためGitに入れない）
+data/
+*.pdf
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.csv
+# 取り込み用 CSV の形の見本（中身はダミー）だけは入れる
+!docs/import/samples/*.csv
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.bak_before_*
+.venv/
+.ruff_cache/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# 会社のロゴ・キャラクター（ローカルで配置）
+/frontend/public/private-assets/
+# public/ の中の画像は、どこに置いても Git に入れない（会社の素材を誤って push しないため）。
+# Linux では大文字・小文字を区別するので、両方を書く
+/frontend/public/**/*.png
+/frontend/public/**/*.PNG
+/frontend/public/**/*.jpg
+/frontend/public/**/*.JPG
+/frontend/public/**/*.jpeg
+/frontend/public/**/*.JPEG
+/frontend/public/**/*.bmp
+/frontend/public/**/*.BMP
+/frontend/public/**/*.gif
+/frontend/public/**/*.GIF
+/frontend/public/**/*.webp
+/frontend/public/**/*.WEBP
+/frontend/public/**/*.tif
+/frontend/public/**/*.TIF
+/frontend/public/**/*.tiff
+/frontend/public/**/*.TIFF

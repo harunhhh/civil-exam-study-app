@@ -1,0 +1,42 @@
+.home-panel-toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  max-width: 100%;
+  padding: 0.35rem 0;
+  border: 0;
+  border-radius: 0.35rem;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.home-panel-toggle:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 4px;
+}
+.home-panel-toggle-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.home-panel-toggle-label {
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+.home-panel-toggle-arrow {
+  color: var(--color-primary);
+}
+.home-panel-toggle-notice {
+  display: inline-block;
+  margin-left: 0.6rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  background: #fff0d9;
+  color: #754318;
+}

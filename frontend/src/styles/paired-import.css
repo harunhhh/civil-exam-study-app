@@ -1,0 +1,4 @@
+@import './paired-import/base.css';
+@import './paired-import/editor.css';
+@import './paired-import/dialogs.css';
+@import './paired-import/overrides.css';

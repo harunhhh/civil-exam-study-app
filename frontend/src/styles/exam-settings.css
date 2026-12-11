@@ -1,0 +1,102 @@
+.exam-settings-panel {
+  padding: 1.3rem;
+  margin: 1.4rem 0;
+  border: 1px solid var(--color-border);
+  border-radius: 0.9rem;
+  background: white;
+  min-width: 0;
+}
+.exam-settings-panel > .selected-exams {
+  margin-top: 0;
+}
+.exam-settings-heading,
+.exam-settings-actions {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.exam-settings-heading h2 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+.exam-settings-summary {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.exam-settings-summary > div {
+  display: grid;
+  grid-template-columns: 8rem minmax(0, 1fr);
+  gap: 0.8rem;
+}
+.exam-settings-summary dt {
+  font-weight: 700;
+}
+.exam-settings-summary dd {
+  margin: 0;
+}
+.exam-settings-summary ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+.exam-settings-help,
+.exam-settings-status {
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+.exam-settings-status:empty {
+  display: none;
+}
+.exam-settings-fields {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.exam-settings-dates {
+  border: 1px solid var(--color-border);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin: 1rem 0;
+  min-width: 0;
+}
+.exam-settings-dates legend {
+  font-weight: 700;
+}
+.exam-settings-check {
+  display: flex;
+  align-items: start;
+  gap: 0.7rem;
+  padding: 0.6rem 0;
+  overflow-wrap: anywhere;
+}
+.exam-settings-check input {
+  flex-shrink: 0;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.2rem;
+}
+.exam-settings-check time {
+  display: block;
+  color: var(--color-muted);
+}
+.exam-settings-actions {
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+.exam-settings-actions .dialog-primary {
+  width: auto;
+  margin: 0;
+}
+@media (max-width: 450px) {
+  .exam-settings-summary > div {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+  }
+  .exam-settings-panel {
+    padding: 1rem;
+  }
+}

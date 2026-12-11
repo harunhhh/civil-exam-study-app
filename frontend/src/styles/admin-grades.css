@@ -1,0 +1,317 @@
+.grade-scope-panel h2 {
+  font-size: 1.2rem;
+}
+.grade-scope-panel > .dialog-field,
+.grade-scope-row > .dialog-field {
+  max-width: 300px;
+}
+/* 表示対象のプルダウンと、管理者を除外する・学習中の人だけにするを横に並べる */
+.grade-scope-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.4rem 1.5rem;
+}
+.grade-scope-row > .dialog-field {
+  flex: 1 1 14rem;
+}
+.grade-scope-row > .grade-exclude-admins {
+  /* プルダウン（高さ約 2.9rem）の中ほどにそろえる */
+  min-height: 2.9rem;
+}
+.grade-target {
+  background: #edf3e5;
+  padding: 1rem;
+  border-radius: 10px;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.answer-history-table {
+  overflow-x: auto;
+}
+.answer-history-table table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.answer-history-table th,
+.answer-history-table td {
+  padding: 0.6rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border);
+}
+.answer-history-table th {
+  background: var(--color-soft);
+  white-space: nowrap;
+}
+.answer-history-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  min-width: 10rem;
+}
+.answer-history-field {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.8rem;
+}
+.answer-history-empty {
+  color: var(--color-muted);
+}
+.answer-history-result {
+  white-space: nowrap;
+  font-weight: 700;
+  color: #9b241c;
+}
+.answer-history-result.is-correct {
+  color: var(--color-primary);
+}
+.answer-history-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.answer-history-kinds {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.answer-history-kinds button {
+  font: inherit;
+  padding: 0.5rem 1.2rem;
+  border: 1px solid #cedcc1;
+  border-radius: 999px;
+  background: #fafcf7;
+  color: var(--color-navy);
+  cursor: pointer;
+}
+.answer-history-kinds button[aria-pressed='true'] {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+.grade-user-picker {
+  display: grid;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+}
+.grade-user-dropdown {
+  border: 1px solid #cedcc1;
+  border-radius: 12px;
+  background: #fafcf7;
+}
+.grade-user-dropdown summary {
+  padding: 0.9rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.grade-user-dropdown-body {
+  display: grid;
+  gap: 0.8rem;
+  padding: 0 1rem 1rem;
+}
+.grade-user-dropdown-body .dialog-field {
+  margin: 0;
+}
+.grade-user-dropdown-body input[type='search'] {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+  padding: 0.7rem;
+  border: 1px solid #aebda3;
+  border-radius: 10px;
+}
+.grade-user-bulk {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.grade-user-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 18rem;
+  overflow-y: auto;
+  border-top: 1px solid var(--color-border);
+}
+.grade-user-list label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.6rem 0.2rem;
+  border-bottom: 1px solid var(--color-border);
+  cursor: pointer;
+}
+.grade-user-list label > span {
+  display: grid;
+  gap: 0.2rem;
+  overflow-wrap: anywhere;
+}
+.grade-user-list small {
+  color: var(--color-muted);
+}
+.grade-user-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+.grade-user-role,
+.grade-user-studying {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--color-soft);
+  font-size: 0.75rem;
+}
+.grade-user-studying {
+  background: #e8f0df;
+  color: #3c5c31;
+}
+.grade-user-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.grade-user-chips li {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.3rem 0.4rem 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: #e5eed7;
+}
+.grade-user-chips button {
+  font: inherit;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0 0.3rem;
+}
+.grade-history-user {
+  max-width: 420px;
+  margin: 1.5rem 0 0;
+}
+.grade-exclude-admins {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: fit-content;
+  margin: 0 0 1rem;
+  cursor: pointer;
+}
+
+/* F23：試験日ごとの成績 */
+.exam-date-choices {
+  display: grid;
+  gap: 0.4rem;
+  margin: 0 0 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+}
+.exam-date-choices legend {
+  padding: 0 0.3rem;
+  font-weight: 700;
+}
+.exam-date-choices label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  overflow-wrap: anywhere;
+}
+.exam-date-grades .answer-history-table td {
+  white-space: nowrap;
+}
+
+.mypage-cheer {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 1.8rem;
+  padding: 1rem 2rem;
+  border-radius: 1rem;
+  background: var(--color-soft);
+}
+.mypage-mascot {
+  width: 140px;
+  height: 145px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+@media (max-width: 700px) {
+  .mypage-cheer {
+    padding: 1rem;
+    gap: 0.8rem;
+  }
+  .mypage-mascot {
+    width: 95px;
+    height: 120px;
+  }
+}
+
+.answer-history-feedback-cell {
+  min-width: 14rem;
+}
+.admin-feedback-editor {
+  display: grid;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+  padding: 0.75rem;
+  border: 1px solid #cedcc1;
+  border-radius: 8px;
+  background: #fafcf7;
+}
+.admin-feedback-judgment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  border: 1px solid #d6e1cb;
+  border-radius: 6px;
+  padding: 0.4rem 0.6rem;
+  margin: 0;
+}
+.admin-feedback-judgment label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+.admin-exp-feedback-panel {
+  margin-top: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid #cedcc1;
+  border-radius: 10px;
+  background: #f5f8ef;
+}
+.admin-exp-feedback-panel h4 {
+  margin: 0 0 0.6rem;
+  font-size: 0.95rem;
+}
+.admin-exp-feedback-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+.admin-exp-feedback-item {
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+}
+.admin-exp-feedback-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}

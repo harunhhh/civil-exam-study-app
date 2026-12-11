@@ -1,0 +1,12 @@
+.live-loading {
+  padding: 2rem;
+  text-align: center;
+}
+.live-notice:empty {
+  display: none;
+}
+.live-notice {
+  padding: 1rem;
+  background: #edf3e5;
+  line-height: 1.8;
+}

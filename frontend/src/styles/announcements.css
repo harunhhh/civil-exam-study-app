@@ -1,0 +1,49 @@
+.notice-management label,
+.notice-question-picker label {
+  display: block;
+  margin: 0.6rem 0;
+}
+.notice-management input:not([type='checkbox']):not(.ui-input),
+.notice-management textarea:not(.ui-textarea),
+.notice-management select:not(.ui-select-native) {
+  display: block;
+  max-width: 100%;
+  width: 36rem;
+  padding: 0.5rem;
+}
+.notice-management article {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid #bdcbb5;
+  border-radius: 0.7rem;
+}
+.mascot-notice-bubble {
+  border: 1px solid #bdcbb5;
+  border-radius: 1rem 1rem 1rem 0;
+  padding: 1rem;
+  margin: 1rem 0;
+  background: #f7faf3;
+}
+.mascot-notice-mascot {
+  width: 5rem;
+  max-width: 100%;
+}
+
+/* fieldsetの内容幅とフォームの固定幅が、狭い管理画面を押し広げないようにする。 */
+.notice-management fieldset {
+  min-width: 0;
+}
+.notice-management legend {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.notice-management input:not([type='checkbox']):not(.ui-input),
+.notice-management textarea:not(.ui-textarea),
+.notice-management select:not(.ui-select-native) {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.notice-management {
+  overflow-wrap: anywhere;
+}

@@ -1,0 +1,31 @@
+/* 出題数のスライダー（ホームの設定画面と学習中の切り替えで共通） */
+.quiz-count-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.quiz-count-title strong {
+  color: var(--color-primary);
+}
+.quiz-count input[type='range'] {
+  width: 100%;
+  accent-color: var(--color-primary);
+  margin: 0.4rem 0 0;
+}
+.quiz-count-ticks {
+  position: relative;
+  height: 1.2rem;
+  margin: 0 0.5rem;
+  font-size: 0.8rem;
+  color: #5d6b55;
+}
+.quiz-count-ticks span {
+  position: absolute;
+  transform: translateX(-50%);
+}
+.quiz-count-note {
+  margin: 0.3rem 0 0;
+  font-size: 0.9rem;
+  color: #5d6b55;
+}

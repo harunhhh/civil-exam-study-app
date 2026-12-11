@@ -1,0 +1,180 @@
+/* 採点の「表示」（共通UIの Field・Select）を見出しの行に並べる */
+.mock-review-status {
+  flex: 0 1 16rem;
+  margin: 0;
+}
+.mock-review-card,
+.mock-feedback-card {
+  margin: 1rem 0;
+  overflow-wrap: anywhere;
+}
+.mock-review-figure {
+  display: block;
+  max-width: 100%;
+  max-height: 30rem;
+  object-fit: contain;
+  margin: 1rem 0;
+}
+.mock-review-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.mock-review-columns > section,
+.mock-feedback-comment {
+  min-width: 0;
+  padding: 1rem;
+  background: #f5f8ef;
+  border-radius: 0.8rem;
+}
+.mock-review-columns h4,
+.mock-feedback-comment h4 {
+  margin: 0 0 0.65rem;
+}
+.mock-review-page .quiz-question-text,
+.mock-feedback-card .quiz-question-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.mock-review-judgment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border: 1px solid #d6e1cb;
+  border-radius: 0.8rem;
+  margin-bottom: 1rem;
+}
+.mock-settings .mock-review-judgment label,
+.mock-settings .mock-feedback-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.mock-settings .mock-feedback-filter input {
+  width: auto;
+}
+.mock-feedback-badge,
+.mock-draft-label {
+  display: inline-block;
+  background: #edf0e9;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+}
+.mock-feedback-badge.is-unread,
+.mock-draft-label {
+  background: #fff0c9;
+  color: #715013;
+}
+.mock-feedback-result {
+  display: inline-block;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+}
+.mock-feedback-result.is-correct {
+  background: #e4f1db;
+  color: #24532c;
+}
+.mock-feedback-result.is-incorrect {
+  background: #f9e5e1;
+  color: #843b2d;
+}
+.mock-feedback-comment {
+  margin: 1rem 0;
+}
+.mock-batch-footer {
+  position: sticky;
+  bottom: 0.5rem;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #b4c5a4;
+  box-shadow: 0 2px 12px #213b221a;
+}
+.mock-batch-footer p {
+  margin: 0;
+}
+@media (max-width: 700px) {
+  .mock-review-columns {
+    grid-template-columns: 1fr;
+  }
+  .mock-batch-footer button {
+    width: 100%;
+  }
+}
+
+.mock-feedback-deliveries {
+  display: grid;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.mock-delivery-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.mock-delivery-row > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.mock-feedback-question-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.mock-feedback-question-nav button[aria-pressed='true'] {
+  background: var(--color-primary);
+  color: white;
+}
+
+.mock-review-request-list {
+  margin: 1rem 0;
+}
+.mock-review-table-wrap {
+  overflow-x: auto;
+}
+.mock-review-request-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+.mock-review-request-table th,
+.mock-review-request-table td {
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #d6e1cb;
+  vertical-align: middle;
+}
+.mock-review-request-table th {
+  font-weight: 700;
+  background: #f5f8ef;
+  white-space: nowrap;
+}
+.mock-review-exam-sub {
+  font-size: 0.84rem;
+  color: #4f644d;
+  margin-top: 0.2rem;
+}
+.mock-review-step-header {
+  align-items: flex-start;
+  border-bottom: 1px solid #d6e1cb;
+  padding-bottom: 0.75rem;
+  margin-bottom: 1rem;
+}
+.mock-review-step-meta {
+  margin: 0 0 0.4rem;
+  font-size: 0.92rem;
+  color: #365037;
+}
+.mock-review-step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

@@ -1,0 +1,347 @@
+.notice-management-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.15fr);
+  gap: 1.5rem;
+  align-items: start;
+  margin-top: 1.5rem;
+}
+.notice-management .quiz-card {
+  min-width: 0;
+  padding: 1.4rem;
+}
+.notice-management h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+.notice-management .notice-form-fields {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.notice-management .dialog-field {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+  margin: 1.1rem 0;
+}
+.notice-management .dialog-field > label {
+  margin: 0;
+  font-weight: 700;
+  color: var(--color-text);
+}
+.notice-management
+  .dialog-field
+  :is(.ui-input, .ui-textarea, .ui-select-native) {
+  width: 100%;
+  max-width: 100%;
+}
+.notice-management
+  .dialog-field
+  :is(
+    input:not(.ui-input),
+    textarea:not(.ui-textarea),
+    select:not(.ui-select-native)
+  ) {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  padding: 0.8rem;
+  border: 1px solid #aebda3;
+  border-radius: 0.65rem;
+  background: white;
+  color: var(--color-text);
+  font: inherit;
+  line-height: 1.5;
+}
+.notice-management
+  .dialog-field
+  :is(
+    input:not(.ui-input),
+    textarea:not(.ui-textarea),
+    select:not(.ui-select-native)
+  ):focus-visible {
+  outline: 3px solid var(--color-soft);
+  border-color: var(--color-primary);
+  outline-offset: 1px;
+}
+.notice-management textarea:not(.ui-textarea) {
+  resize: vertical;
+  min-height: 9rem;
+}
+.notice-management .dialog-field small {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+.notice-period-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0 1rem;
+}
+.notice-management .notice-question-picker {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.7rem;
+  background: var(--color-background);
+  max-height: 24rem;
+  overflow: auto;
+}
+.notice-form-actions,
+.notice-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+}
+.notice-management .notice-form-actions button,
+.notice-management .notice-card-actions button {
+  margin: 0;
+}
+.notice-management-cheer {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 0.8rem;
+  background: var(--color-soft);
+  line-height: 1.8;
+}
+.notice-management-cheer img {
+  width: 65px;
+  flex-shrink: 0;
+}
+.notice-management-cheer p {
+  margin: 0;
+}
+.notice-list-heading {
+  display: flex;
+  gap: 0.7rem;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.notice-list-heading h2 {
+  margin: 0;
+}
+.notice-list-switch {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+.notice-management .notice-list-switch button {
+  margin: 0;
+}
+.notice-management .notice-card {
+  margin: 1rem 0;
+  padding: 1.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  background: var(--color-background);
+}
+.notice-card-heading {
+  display: flex;
+  gap: 0.6rem;
+  align-items: start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.notice-card-heading h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  flex: 1 1 12rem;
+}
+.notice-status {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 1rem;
+  white-space: nowrap;
+  background: #edf0e9;
+  color: var(--color-muted);
+}
+.notice-status.is-published {
+  color: var(--color-primary);
+  background: var(--color-soft);
+}
+.notice-status.is-scheduled {
+  color: #756119;
+  background: #fff3cd;
+}
+.notice-card-meta {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 0.8rem 0;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+}
+.notice-card-meta span {
+  padding: 0.2rem 0.5rem;
+  background: white;
+  border-radius: 0.3rem;
+}
+.notice-card-period {
+  margin: 1rem 0;
+  font-size: 0.85rem;
+}
+.notice-card-period > div {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  gap: 0.4rem;
+  margin: 0.4rem 0;
+}
+.notice-card-period dd {
+  margin: 0;
+}
+.notice-card-full summary {
+  color: var(--color-primary);
+  font-weight: 700;
+  cursor: pointer;
+}
+.notice-list-pages {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.notice-period-dialog,
+.notice-period-dialog.ui-dialog {
+  box-sizing: border-box;
+  width: min(34rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 1.4rem;
+  overflow-wrap: anywhere;
+}
+.notice-period-dialog::backdrop {
+  background: #25334a80;
+}
+@media (max-width: 1000px) {
+  .notice-management-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 540px) {
+  .notice-management .quiz-card {
+    padding: 1rem;
+  }
+  .notice-management .notice-card {
+    padding: 1rem;
+  }
+  .notice-form-actions button,
+  .notice-card-actions button {
+    flex: 1 1 100%;
+  }
+  .notice-management-cheer {
+    align-items: start;
+    gap: 0.7rem;
+    padding: 0.8rem;
+  }
+  .notice-management-cheer img {
+    width: 50px;
+  }
+}
+.notice-management input[type='checkbox'] {
+  accent-color: var(--color-primary);
+}
+.notice-management .notice-question-picker {
+  max-height: none;
+  overflow: visible;
+}
+.notice-management .notice-link-dialog {
+  width: min(1600px, 94vw);
+  max-width: 94vw;
+}
+.notice-management .notice-link-dialog .mock-picker-window-list,
+.notice-management .notice-link-dialog .mock-picker-window-preview {
+  min-width: 0;
+  max-height: min(65dvh, 44rem);
+  overflow: auto;
+  scrollbar-gutter: stable;
+}
+.notice-management .notice-link-dialog button {
+  margin: 0;
+}
+
+/* お知らせ一覧：数が多いときは枠の中でスクロールする */
+.notice-card-list {
+  display: grid;
+  gap: 1rem;
+  max-height: 70vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-right: 0.3rem;
+  scrollbar-gutter: stable;
+}
+.notice-card-list > .notice-card {
+  margin: 0;
+}
+/* お知らせの編集と採点ペアの設定をまとめたメニュー */
+.notice-card-menu {
+  position: relative;
+}
+.notice-card-menu > summary {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.6rem;
+  padding: 0 1rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 0.65rem;
+  background: white;
+  color: var(--color-primary);
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+}
+.notice-card-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.notice-card-menu > summary:focus-visible {
+  outline: 3px solid #7f9872;
+  outline-offset: 2px;
+}
+.notice-card-menu-items {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 0.4rem);
+  z-index: 10;
+  display: grid;
+  gap: 0.4rem;
+  min-width: max-content;
+  max-width: min(90vw, 26rem);
+  padding: 0.6rem;
+  border: 1px solid #aebda3;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgb(25 40 25 / 18%);
+}
+.notice-management .notice-card-menu-items button {
+  width: 100%;
+  justify-content: flex-start;
+  white-space: normal;
+  text-align: left;
+}
+@media (max-width: 640px) {
+  .notice-card-menu {
+    flex: 1 1 100%;
+  }
+  .notice-card-menu > summary {
+    justify-content: center;
+  }
+  .notice-card-menu-items {
+    left: 0;
+    right: 0;
+    min-width: 0;
+  }
+}

@@ -1,0 +1,27 @@
+.notice-pair-settings {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+.notice-pair-row,
+.notice-pair-heading {
+  display: grid;
+  grid-template-columns: minmax(6rem, 1fr) minmax(10rem, 2fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+.notice-pair-row > * {
+  min-width: 0;
+}
+@media (max-width: 600px) {
+  .notice-pair-heading {
+    display: none;
+  }
+  .notice-pair-row {
+    grid-template-columns: 1fr;
+    padding: 0.75rem 0;
+    border-top: 1px solid var(--color-border);
+  }
+}

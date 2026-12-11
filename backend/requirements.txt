@@ -1,0 +1,16 @@
+# プロジェクトで共有する必要パッケージ（バージョン範囲）。
+# 実際の個人PCのインストール済みバージョンを示す pip freeze ではありません。
+# pyproject.toml の [project].dependencies と [project.optional-dependencies].dev に合わせる。
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic-settings>=2.6,<3.0
+SQLAlchemy>=2.0,<3.0
+alembic>=1.16,<2.0
+argon2-cffi>=23.1,<26.0
+email-validator>=2.0,<3.0
+python-multipart>=0.0.20,<1.0
+PyMuPDF>=1.26,<2.0
+pytest>=8.0,<10.0
+pytest-xdist>=3.6,<4.0
+httpx>=0.27,<1.0
+ruff>=0.11,<1.0

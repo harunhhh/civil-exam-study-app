@@ -1,0 +1,143 @@
+.admin-report-notice {
+  display: inline-flex;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 0;
+  padding: 0;
+  border: 1px solid #cedcc1;
+  border-radius: 10px;
+  background: #f4f8ee;
+  color: #2d4c2e;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.2;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.admin-report-notice.has-open-reports {
+  border-color: #d69829;
+  background: #fff8e6;
+  color: #6b3e00;
+}
+
+.admin-report-notice p {
+  margin: 0;
+  display: flex;
+  align-items: stretch;
+}
+
+.admin-report-notice button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem 0.7rem;
+  border: 0;
+  border-left: 1px solid rgba(45, 76, 46, 0.16);
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.55);
+  color: inherit;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.admin-report-notice.has-open-reports button {
+  border-left-color: rgba(169, 104, 20, 0.22);
+}
+
+.admin-report-notice button:hover:not(:disabled) {
+  background: rgba(45, 76, 46, 0.08);
+}
+
+.admin-report-notice.has-open-reports button:hover:not(:disabled) {
+  background: rgba(214, 152, 41, 0.14);
+}
+
+.admin-report-notice .admin-report-link {
+  padding: 0.65rem 0.85rem;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.admin-report-notice button:focus-visible {
+  outline: 2px solid var(--color-navy, #25334a);
+  outline-offset: -2px;
+}
+
+.admin-report-notice button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.header-account-actions:has(> .admin-report-notice) {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+@media (max-width: 960px) {
+  .admin-report-notice .admin-report-link {
+    padding: 0.55rem 0.7rem;
+    font-size: 0.8rem;
+  }
+
+  .admin-report-notice button:not(.admin-report-link) {
+    padding: 0.55rem 0.6rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .admin-report-notice {
+    max-width: 100%;
+    white-space: normal;
+  }
+
+  .admin-report-notice .admin-report-link {
+    padding: 0.5rem 0.6rem;
+    font-size: 0.78rem;
+  }
+}
+
+.learner-notice-badge-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.65rem;
+  border: 1px solid #f87171;
+  border-radius: 9999px;
+  background: #fef2f2;
+  color: #991b1b;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.learner-notice-badge-btn:hover {
+  background: #fee2e2;
+  border-color: #ef4444;
+}
+
+.learner-notice-badge-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.2rem;
+  height: 1.2rem;
+  padding: 0 0.3rem;
+  border-radius: 9999px;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}

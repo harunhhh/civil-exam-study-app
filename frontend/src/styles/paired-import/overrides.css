@@ -1,0 +1,452 @@
+.workspace-records-dialog:has(.workspace-records-columns) > .dialog-field,
+.workspace-records-dialog .import-metadata-grid > .dialog-field {
+  margin: 0;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+}
+.workspace-records-dialog .import-metadata-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+.workspace-records-dialog .import-metadata-grid select,
+.workspace-records-dialog .import-metadata-grid .classification-trigger {
+  height: 32px;
+  min-height: 32px;
+  padding: 0.35rem 0.4rem;
+  font-size: 0.8rem;
+}
+.workspace-records-dialog:has(.workspace-records-columns) > p {
+  margin: 0.4rem 0;
+  font-size: 0.75rem;
+}
+.workspace-record-actions > button {
+  max-width: 100%;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.8rem;
+}
+@media (max-width: 600px) {
+  .workspace-records-dialog .import-metadata-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.import-choice-copy-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+  flex-wrap: wrap;
+}
+.import-choice-copy-btn {
+  font-size: 0.8rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+/* 問題追加・編集内の作業ウィンドウは同じ広い外枠を使う。
+   トリミングと問題プレビューは広すぎるため、以前の大きさ（image-crop.css・上の .import-question-dialog）のままにする。 */
+.paired-import-page
+  dialog:is(
+    .paired-files-dialog,
+    .import-image-dialog,
+    .import-csv-export-dialog
+  ) {
+  box-sizing: border-box;
+  width: calc(100vw - 2rem);
+  max-width: none;
+  height: calc(100dvh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: clamp(0.75rem, 1.5vw, 1.25rem);
+  overflow: auto;
+  border: 1px solid #cedcc1;
+  border-radius: 16px;
+}
+
+/* 広い履歴ウィンドウの残り高さを、一覧とプレビューで使う。 */
+.paired-import-page dialog[aria-labelledby='workspace-history-title'][open] {
+  display: flex;
+  flex-direction: column;
+}
+.paired-import-page
+  dialog[aria-labelledby='workspace-history-title']
+  > .workspace-records-columns {
+  flex: 1;
+  min-height: 0;
+  align-items: stretch;
+}
+.paired-import-page
+  dialog[aria-labelledby='workspace-history-title']
+  .workspace-records-list,
+.paired-import-page
+  dialog[aria-labelledby='workspace-history-title']
+  .workspace-record-preview {
+  min-height: 0;
+  max-height: none;
+  overflow: auto;
+}
+.paired-import-page
+  dialog[aria-labelledby='workspace-history-title']
+  .workspace-records-list
+  article {
+  display: block;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  border: 1px solid #cedcc1;
+  border-radius: 12px;
+  background: #fff;
+}
+.paired-import-page
+  dialog[aria-labelledby='workspace-history-title']
+  .workspace-records-list
+  article
+  > span {
+  display: block;
+}
+.paired-import-page
+  dialog[aria-labelledby='workspace-history-title']
+  .workspace-records-list
+  article
+  > .mypage-back {
+  margin-top: 0.6rem;
+}
+@media (max-width: 750px) {
+  .paired-import-page dialog[aria-labelledby='workspace-history-title'][open] {
+    display: block;
+  }
+  .paired-import-page
+    dialog[aria-labelledby='workspace-history-title']
+    .workspace-records-list,
+  .paired-import-page
+    dialog[aria-labelledby='workspace-history-title']
+    .workspace-record-preview {
+    overflow: visible;
+  }
+}
+
+/* Keep the source mounted when folded so file selections and edits survive. */
+.paired-import-source[hidden] {
+  display: none;
+}
+.paired-import-layout.is-source-collapsed {
+  grid-template-columns: minmax(0, 1fr);
+}
+.workspace-source-toggle {
+  margin-bottom: 0.75rem;
+}
+.paired-import-page details.quiz-card > summary {
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+.paired-import-page details.quiz-card[open] > summary {
+  margin-bottom: 1rem;
+}
+.workspace-select-checkbox {
+  flex: 0 0 1.2rem;
+  width: 1.2rem !important;
+  height: 1.2rem;
+  accent-color: var(--color-primary);
+}
+.workspace-history-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+.workspace-history-picker {
+  min-width: 0;
+}
+.workspace-records-list .workspace-restore-all {
+  width: 100%;
+  font-size: 1rem;
+  min-height: 48px;
+  padding: 0.75rem 1rem;
+}
+.workspace-history-picker article {
+  display: flex;
+  align-items: center;
+}
+.workspace-history-picker .workspace-history-select {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Question-workspace controls only; learner previews retain the live quiz styling. */
+.paired-import-page .workspace-select {
+  width: 100%;
+  min-width: 0;
+}
+.paired-import-page .workspace-select > .classification-filter {
+  margin: 0;
+  gap: 0;
+}
+.paired-import-page .workspace-select > .classification-filter > span {
+  display: none;
+}
+.paired-import-page .classification-trigger {
+  min-height: 48px;
+  height: auto;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.paired-import-page
+  :is(
+    input:not([type]),
+    input[type='text'],
+    input[type='number'],
+    input[type='search'],
+    textarea
+  ):not(.quiz-text-answer):not(
+    .workspace-inline-preview *,
+    .import-question-dialog *
+  ) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  border: 1px solid #b6c8a8;
+  border-radius: 10px;
+  background: #fff;
+  color: #263b2b;
+  padding: 0.6rem 0.8rem;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.65;
+}
+.paired-import-page
+  :is(
+    input:not([type]),
+    input[type='text'],
+    input[type='number'],
+    input[type='search'],
+    textarea
+  ):focus-visible {
+  outline: 2px solid #6f9259;
+  outline-offset: 2px;
+}
+.paired-import-page input[type='file'] {
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.25rem 0;
+  font: inherit;
+  font-weight: 400;
+  color: #526247;
+}
+.paired-import-page input[type='file']::file-selector-button {
+  min-height: 48px;
+  margin-right: 0.7rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 10px;
+  background: #f5f8ef;
+  color: var(--color-primary);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.paired-import-page input[type='file']:disabled::file-selector-button {
+  opacity: 0.5;
+  cursor: default;
+}
+.paired-import-page
+  input[type='file']:not(:disabled)::file-selector-button:hover {
+  background: #e5eed7;
+}
+.import-tab-item[data-year-tone] {
+  border-bottom: 4px solid var(--tab-year-color);
+}
+.import-tab-item[data-year-tone='0'] {
+  --tab-year-color: #3c7b58;
+}
+.import-tab-item[data-year-tone='1'] {
+  --tab-year-color: #39749a;
+}
+.import-tab-item[data-year-tone='2'] {
+  --tab-year-color: #96632e;
+}
+.import-tab-item[data-year-tone='3'] {
+  --tab-year-color: #86649c;
+}
+.import-tab-item[data-year-tone='4'] {
+  --tab-year-color: #a44f66;
+}
+.import-tab-item[data-year-tone='5'] {
+  --tab-year-color: #2a8585;
+}
+.import-tab-item[data-year-tone='6'] {
+  --tab-year-color: #79752c;
+}
+.import-tab-item[data-year-tone='7'] {
+  --tab-year-color: #656c9a;
+}
+.import-tab-year {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-right: 0.5rem;
+}
+.import-tab-year i {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: var(--tab-year-color);
+}
+.paired-import-page .import-tab-item > button[role='tab'] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.25rem;
+  max-width: 290px;
+}
+.paired-import-page .import-tab-title {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.paired-import-page .import-add-selected {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.paired-import-page .workspace-record-action-buttons > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  max-width: 100%;
+  min-height: 48px;
+  margin: 0;
+  padding: 0.6rem 1rem;
+  flex: 0 1 auto;
+  font: inherit;
+  line-height: 1.5;
+}
+.workspace-preview-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+.workspace-image-destination {
+  width: min(100%, 16rem);
+  min-width: 0;
+  margin: 0;
+  gap: 0.25rem;
+}
+.workspace-image-addition {
+  min-width: 0;
+  margin: 0.75rem 0;
+  padding: 0.75rem;
+  border: 1px solid #d3dfc9;
+  border-radius: 12px;
+  background: #f8faf5;
+}
+.workspace-image-addition > summary {
+  cursor: pointer;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.workspace-image-addition[open] > summary {
+  margin-bottom: 0.75rem;
+}
+.workspace-file-control {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  width: 100%;
+  min-width: 0;
+}
+.workspace-file-control > button {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+}
+.workspace-file-status {
+  font-weight: 400;
+  flex: 1 1 14rem;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.paired-import-page dialog.import-image-dialog {
+  width: fit-content;
+  min-width: min(320px, calc(100vw - 2rem));
+  max-width: min(1200px, calc(100vw - 2rem));
+  height: fit-content;
+  max-height: calc(100dvh - 2rem);
+  inset: 0;
+  margin: auto;
+}
+.paired-import-page dialog.import-image-dialog > img {
+  max-width: min(1100px, calc(100vw - 5rem));
+  max-height: calc(100dvh - 12rem);
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+.workspace-file-picker-fold > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.4rem 0;
+}
+.workspace-file-picker-fold[open] > summary {
+  margin-bottom: 0.5rem;
+}
+
+/* Keep tab navigation usable even when many questions make the thumb tiny. */
+.paired-import-page .import-tab-scroll {
+  flex: 0 0 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 0;
+  background: #eaf0e4;
+  color: #335d35;
+  font-size: 1.6rem;
+  padding: 0;
+}
+.paired-import-page .import-problem-tabs {
+  scrollbar-width: auto;
+}
+.paired-import-page .import-placed-images > li {
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+/* 表示先のある行は、ラベルに基準の幅を持たせる。足りないときは表示先とボタンが次の行へ回る
+   （基準の幅が 0 だと折り返さずにラベルだけが縮み、1 文字ずつ縦に並んでいた）。
+   640px 以下は縦に並べるので、基準の幅が高さに効かないよう、横に並ぶ幅だけにする */
+@media (min-width: 641px) {
+  .paired-import-page
+    .import-placed-images
+    > li:has(> .workspace-image-destination)
+    > .import-placed-preview {
+    flex: 1 1 12rem;
+  }
+}
+@media (max-width: 640px) {
+  .paired-import-page .import-placed-images > li {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .paired-import-page .import-placed-preview {
+    width: 100%;
+    min-width: 0;
+  }
+  .paired-import-page .import-image-actions {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+}

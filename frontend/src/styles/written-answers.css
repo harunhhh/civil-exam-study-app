@@ -1,0 +1,206 @@
+/* F35：記述の振り返り（S07）・経験記述のフォーマット（A11）・経験記述を書く部品 */
+.written-review-title-row {
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.written-review-title-row > div {
+  flex: 1 1 24rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.written-review-title-row > button {
+  flex: 0 0 auto;
+  max-width: 100%;
+  white-space: normal;
+}
+.experience-answer-list {
+  display: grid;
+  gap: 1rem;
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+.experience-answer {
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  padding: 1rem;
+  background: #fff;
+}
+.experience-answer-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+.experience-answer-heading h3 {
+  margin: 0;
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.experience-answer-date {
+  margin: 0.3rem 0 0.8rem;
+  color: var(--color-muted);
+  font-size: 0.85rem;
+  overflow-wrap: anywhere;
+}
+.experience-answer dl {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0 0 0.8rem;
+}
+.experience-answer dt {
+  font-weight: 700;
+}
+.experience-answer dd {
+  margin: 0.2rem 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.experience-review-comment {
+  background: var(--color-soft);
+  border-radius: 8px;
+  padding: 0.6rem 0.8rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.written-badge {
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: var(--color-soft);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.written-badge.is-correct {
+  background: #e8f0df;
+  color: #3c5c31;
+}
+.written-badge.is-incorrect {
+  background: #fde2df;
+  color: #8a2c22;
+}
+.written-badge.is-pending,
+.answer-history-result.is-pending {
+  color: #735d13;
+}
+.written-badge.is-pending {
+  background: #fff3cd;
+}
+.written-notice {
+  background: #edf3e5;
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+}
+.written-subtitle {
+  margin: 1.5rem 0 0.8rem;
+  font-size: 1.1rem;
+}
+.experience-form fieldset,
+.experience-format-form fieldset {
+  display: grid;
+  gap: 0.8rem;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.experience-form legend,
+.experience-format-form legend {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+.experience-form textarea:not(.ui-textarea),
+.experience-format-form textarea:not(.ui-textarea) {
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+}
+.experience-form-title {
+  margin: 0;
+  font-weight: 700;
+}
+.experience-form-hint {
+  display: block;
+  color: var(--color-muted);
+  font-weight: 400;
+  white-space: pre-wrap;
+}
+.experience-form-count {
+  justify-self: end;
+  color: var(--color-muted);
+}
+.experience-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+.written-question-details {
+  margin: 0.6rem 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.written-question-details[open] {
+  min-width: min(26rem, 70vw);
+  max-width: 36rem;
+}
+.written-question-details summary {
+  cursor: pointer;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+.written-question-details .quiz-question-text {
+  white-space: pre-wrap;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+.written-question-details img {
+  max-width: 100%;
+  height: auto;
+}
+.written-question-choices {
+  list-style: none;
+  padding: 0;
+}
+.experience-feedback {
+  border-top: 1px solid var(--color-border);
+  margin-top: 0.8rem;
+  padding-top: 0.6rem;
+}
+.experience-feedback h4 {
+  margin: 0;
+}
+.experience-format-form {
+  margin-bottom: 1.5rem;
+}
+.experience-active {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+}
+
+.written-review-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  max-width: 64rem;
+  align-items: end;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+.written-review-filters > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.written-review-problem {
+  overflow-wrap: anywhere;
+}
+.written-review-problem img {
+  max-width: 100%;
+  height: auto;
+}
+
+.written-review-filters .ui-select > .classification-filter > span {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+}

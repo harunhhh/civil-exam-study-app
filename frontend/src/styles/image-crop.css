@@ -1,0 +1,54 @@
+.image-crop-dialog {
+  box-sizing: border-box;
+  width: min(760px, calc(100vw - 32px));
+  max-height: 90vh;
+  overflow: auto;
+}
+.image-crop-stage {
+  position: relative;
+  width: 100%;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+  cursor: crosshair;
+  background: #eee;
+}
+.image-crop-stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+}
+.image-crop-selection {
+  position: absolute;
+  border: 2px solid #0877c9;
+  box-sizing: border-box;
+  background: #0877c922;
+  box-shadow: 0 0 0 2000px #0005;
+  pointer-events: none;
+}
+.image-crop-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0;
+}
+.image-crop-fields label {
+  display: grid;
+  gap: 4px;
+  flex: 1 1 90px;
+  min-width: 0;
+}
+.image-crop-fields input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.image-crop-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.image-crop-actions button {
+  width: auto;
+}
